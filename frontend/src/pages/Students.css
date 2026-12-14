@@ -1,0 +1,539 @@
+
+/* Main Container */
+
+.students-container {
+  max-width: 1250px;
+  margin: 35px auto;
+  padding: 28px;
+  color: #1e293b;
+}
+
+/* Page Header */
+
+.students-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.students-page-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  color: #172554;
+}
+
+.students-page-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.students-refresh-btn {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #172554;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.students-refresh-btn:hover {
+  background: #1e40af;
+}
+
+.students-refresh-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Alerts */
+
+.student-alert {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.student-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.student-error {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Summary Cards */
+
+.student-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.student-summary-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.student-summary-card span {
+  display: block;
+  margin-bottom: 12px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.student-summary-card strong {
+  color: #172554;
+  font-size: 30px;
+}
+
+/* Sections */
+
+.student-section {
+  padding: 25px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px rgba(15, 23, 42, 0.04);
+}
+
+.student-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.student-section-header h2,
+.student-section > h2 {
+  margin: 0 0 7px;
+  color: #172554;
+  font-size: 20px;
+}
+
+.student-section-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Interested Lead Cards */
+
+.student-lead-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.student-lead-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.student-lead-card h3 {
+  margin: 0 0 7px;
+  color: #1e293b;
+  font-size: 16px;
+}
+
+.student-lead-card p {
+  margin: 0 0 6px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.student-lead-card span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.student-lead-card button {
+  flex-shrink: 0;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-lead-card button:hover {
+  background: #1d4ed8;
+}
+
+.student-lead-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Edit Form */
+
+.student-edit-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  padding: 22px;
+  margin-top: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.student-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.student-form-group label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.student-form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: #ffffff;
+}
+
+.student-form-group input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.student-form-actions {
+  display: flex;
+  gap: 10px;
+  grid-column: 1 / -1;
+}
+
+.student-primary-btn,
+.student-cancel-btn {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-primary-btn {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.student-primary-btn:hover {
+  background: #1d4ed8;
+}
+
+.student-cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.student-cancel-btn:hover {
+  background: #cbd5e1;
+}
+
+/* Search and Filter */
+
+.student-filters {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.student-filters input,
+.student-filters select {
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+}
+
+.student-filters input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.student-filters select {
+  min-width: 190px;
+}
+
+.student-filters input:focus,
+.student-filters select:focus {
+  border-color: #2563eb;
+}
+
+/* Student Table */
+
+.student-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.student-table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+}
+
+.student-table th {
+  padding: 15px;
+  background: #f1f5f9;
+  color: #334155;
+  text-align: left;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.student-table td {
+  padding: 14px 15px;
+  border-top: 1px solid #e2e8f0;
+  color: #475569;
+  font-size: 13px;
+}
+
+.student-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.student-table td strong {
+  color: #1d4ed8;
+}
+
+/* Action Buttons */
+
+.student-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.student-actions button {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.student-view-btn {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.student-edit-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.student-delete-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.student-view-btn:hover {
+  background: #bae6fd;
+}
+
+.student-edit-btn:hover {
+  background: #bfdbfe;
+}
+
+.student-delete-btn:hover {
+  background: #fecaca;
+}
+
+.student-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Empty State */
+
+.student-empty {
+  padding: 25px;
+  text-align: center;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Student Details Modal */
+
+.student-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.student-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.student-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.student-modal-header h2 {
+  margin: 0;
+  color: #172554;
+  font-size: 21px;
+}
+
+.student-modal-header button {
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.student-details p {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 12px 0;
+  margin: 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.student-details strong {
+  color: #334155;
+}
+
+.student-details span {
+  color: #64748b;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.student-modal-close-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #172554;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .students-container {
+    margin: 15px;
+    padding: 10px;
+  }
+
+  .students-page-header {
+    align-items: flex-start;
+  }
+
+  .students-page-header h1 {
+    font-size: 23px;
+  }
+
+  .student-summary {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .student-section {
+    padding: 16px;
+  }
+
+  .student-lead-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .student-lead-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .student-lead-card button {
+    width: 100%;
+  }
+
+  .student-edit-form {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+
+  .student-form-actions {
+    grid-column: 1;
+    flex-direction: column;
+  }
+
+  .student-form-actions button {
+    width: 100%;
+  }
+
+  .student-filters {
+    flex-direction: column;
+  }
+
+  .student-filters input,
+  .student-filters select {
+    width: 100%;
+  }
+
+  .student-details p {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .student-details span {
+    text-align: left;
+  }
+}

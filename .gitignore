@@ -1,0 +1,52 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Django environment and database
+.env
+.env.*
+!.env.example
+db.sqlite3
+*.sqlite3
+
+# Uploaded media
+backend/media/
+
+# Database backups
+*.sql
+*.dump
+*.bak
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Production build
+dist/
+frontend/dist/
+build/
+
+# Environment files
+.env.local
+.env.production
+.env.development
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
